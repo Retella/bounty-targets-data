@@ -298,6 +298,13 @@ stream.launchdarkly.com
 docs.launchdarkly.com
 launchdarkly.com
 legacy-blockexplorer.electroneum.com
+manager.trial.lsk.lightspeed.app
+mylightspeed.app
+hq.breadcrumb.com
+developers.retail.lightspeed.app
+payment-connectors.vendhq.com
+store.retail.lightspeed.app
+app.ecwid.com
 proxy-production.lime.bike
 web-message.lime.bike
 web-message-high.lime.bike
@@ -36975,13 +36982,6 @@ vrt.be
 myaccount.vtm.be
 vtm.be
 vtmgo.be
-api-wallet.venly.io
-api.arkane.network
-connect.venly.io
-login.arkane.network
-login.venly.io
-wallet.venly.io
-api-wallet-sandbox.venly.io
 viper.uat.vlerick.com
 www-tst.vlerick.com
 app.getflywheel.com
