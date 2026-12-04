@@ -2903,8 +2903,6 @@ www.paypal-*.com
 *.tstaging.com
 *.tstaging.tools
 *.fetlife.com
-*.algolia.net
-*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -3188,6 +3186,15 @@ www.fing.com*
 *.werkenbijkarwei.nl
 *.karweioutletstore.nl
 *.latchapp.com
+*.klubcinema.fr
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
+*.landmarkcinemas.com
+*.mjrtheatres.com
 *.kiwa.com
 *.kiwaimpact.com
 *.kiwa.info

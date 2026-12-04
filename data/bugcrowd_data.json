@@ -17570,22 +17570,22 @@
           "type": "other",
           "target": "https://nordpass.com/download/chrome/",
           "uri": "https://nordpass.com/download/chrome/",
-          "name": "NordPass Browser extensions - Chrome",
-          "ipAddress": ""
+          "name": "NordPass Browser extension - Chrome",
+          "ipAddress": null
         },
         {
           "type": "website",
           "target": "https://nordpass.com/download/firefox/",
           "uri": "https://nordpass.com/download/firefox/",
-          "name": "NordPass Browser extensions - Firefox",
-          "ipAddress": ""
+          "name": "NordPass Browser extension - Firefox",
+          "ipAddress": null
         },
         {
           "type": "website",
           "target": "https://nordpass.com/download/edge/",
           "uri": "https://nordpass.com/download/edge/",
-          "name": "NordPass Browser extensions - Edge",
-          "ipAddress": ""
+          "name": "NordPass Browser extension - Edge",
+          "ipAddress": null
         },
         {
           "type": "website",
@@ -18060,13 +18060,6 @@
         },
         {
           "type": "website",
-          "target": "mymhs.nmfn.com",
-          "uri": "",
-          "name": "mymhs.nmfn.com",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
           "target": "nmresearchlibrary.nml.com",
           "uri": "",
           "name": "nmresearchlibrary.nml.com",
@@ -18077,6 +18070,20 @@
           "target": "nwm.com",
           "uri": "",
           "name": "nwm.com",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
+          "target": "m3.nml.com",
+          "uri": null,
+          "name": "m3.nml.com",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "mymhs.nmfn.com",
+          "uri": "",
+          "name": "mymhs.nmfn.com",
           "ipAddress": ""
         },
         {
@@ -18370,6 +18377,20 @@
           "target": "portal.octopus.com",
           "uri": "",
           "name": "portal.octopus.com",
+          "ipAddress": ""
+        },
+        {
+          "type": "other",
+          "target": "learning.octopus.com",
+          "uri": null,
+          "name": "learning.octopus.com",
+          "ipAddress": null
+        },
+        {
+          "type": "other",
+          "target": "*.dev.octopus.com",
+          "uri": "",
+          "name": "*.dev.octopus.com",
           "ipAddress": ""
         }
       ]
