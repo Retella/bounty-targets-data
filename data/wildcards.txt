@@ -2913,7 +2913,6 @@ www.paypal-*.com
 *.ovo.id
 *.ovofinansial.com
 *.kayak.com
-*.hey.com
 *.pci.shopifyinc.com
 *.shopify.com
 *.shopify.io
@@ -3511,6 +3510,7 @@ aqora.naiad.*
 *.innocentdrinks.pt
 *.innocentgrotevergroening.nl
 *.theperfumeshop.com
+*.telegraph.co.uk
 *.toasttab.com
 *.xtrachef.com
 *.getsling.com
@@ -3538,6 +3538,9 @@ aqora.naiad.*
 *.tweakers.net
 *.tweakimg.net
 *.unibas.ch
+*.topperpay.com
+*.optimuscards.com
+*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.vlerick.com
