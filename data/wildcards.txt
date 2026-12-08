@@ -57,7 +57,6 @@
 *.dbt.com
 *.dbtlabs.com
 *.kiln.it
-*.central.arubanetworks.com
 *.movilepay.com
 *.movilepay.com.br
 *.indeedflex.com
@@ -2494,10 +2493,14 @@ www.amazon.*
 *.boavistaservicos.com.br
 *.bvsnet.com.br
 *.certificadoboavista.com.br
+*.circuloapps.com
+*.circuloapps.mx
+*.circulodecredito.com.mx
+*.circulodeinnovacion.com
+*.circulodeinnovacion.com.mx
 *.creditapps.com.au
 *.decisionpoint3.com
 *.equifax.cr
-*.fraudday.com
 *.idwatchdog.com
 *.konduto.blog
 *.konduto.com
@@ -2505,6 +2508,8 @@ www.amazon.*
 *.ntcusa.com
 *.redeverdeamarela.com.br
 *.scpcnet.com.br
+*.solicita-tu-credito.com
+*.solicituddigital.com
 *.vedaadvantage.com
 *.vedaadvantage.com.au
 *.vedaadvantage.com.nz
@@ -2913,6 +2918,7 @@ www.paypal-*.com
 *.ovo.id
 *.ovofinansial.com
 *.kayak.com
+*.hey.com
 *.pci.shopifyinc.com
 *.shopify.com
 *.shopify.io
@@ -3220,6 +3226,9 @@ www.fing.com*
 *.dev.mobilevikings.be
 *.nestle.com
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.inboundrelease.com
 *.certifiedpickup.com
 *.nxtport.com
@@ -3538,9 +3547,6 @@ aqora.naiad.*
 *.tweakers.net
 *.tweakimg.net
 *.unibas.ch
-*.topperpay.com
-*.optimuscards.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.vlerick.com
