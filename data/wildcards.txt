@@ -71,8 +71,6 @@
 *.klaviyo-dev.com
 *.clovesoftware.com
 *.clovesoftware-dev.com
-*.linktree-extensions.com
-*.plannthat.com
 *.lululemon.com
 bugcrowd-*your-own-instance*.cloud.mattermost.com
 *.gp.monash.edu
@@ -2500,6 +2498,7 @@ www.amazon.*
 *.circulodeinnovacion.com.mx
 *.creditapps.com.au
 *.decisionpoint3.com
+*.digitalriskreduction.com
 *.equifax.cr
 *.idwatchdog.com
 *.konduto.blog
@@ -2978,6 +2977,9 @@ www.paypal-*.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.reserveamerica.com
 *.aspirafocus.com
 *.attentia.be
@@ -3216,19 +3218,8 @@ www.fing.com*
 *.marionnaud.cz
 *.marionnaud.ro
 *.marionnaud.sk
-*.mas.mobilevikings.be
-*.mobilevikings.be
-*.prd-pub.mobilevikings.be
-*.prd.mobilevikings.be
-*.acc-pub.mobilevikings.be
-*.acc.mobilevikings.be
-*.dev-pub.mobilevikings.be
-*.dev.mobilevikings.be
 *.nestle.com
 *.nexuzhealth.*
-*.ninjakiwi.me
-*.nkstatic.com
-*.souparea.com
 *.inboundrelease.com
 *.certifiedpickup.com
 *.nxtport.com
