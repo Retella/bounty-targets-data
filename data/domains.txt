@@ -335,6 +335,18 @@ lp.lime.bike
 orchard.limeinternal.com
 www.li.me
 gpt.lime.bike
+linktr.ee
+linktree.com
+tr.ee
+odesli.co
+odesli.com
+song.link
+songlink.io
+album.link
+artist.link
+pods.link
+playlist.link
+mylink.page
 shop.lululemon.com
 www.lululemon.de
 www.eu.lululemon.com
@@ -2465,8 +2477,6 @@ dust.tt
 api.prod.whoop.com
 app.whoop.com
 shop.whoop.com
-app.hex.tech
-hex.tech
 chatspot.ai
 hubspot.net
 open.oppomobile.com
@@ -2822,10 +2832,6 @@ hoop.nba.com
 hoopsfortroops.nba.com
 huddle.nba.com
 id.nba.com
-identity-dev.nba.com
-identity-ng.nba.com
-identity-ping.nba.com
-identity-qa.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -2834,9 +2840,6 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-identity-uat.nba.com
-identity.nba.com
-identity.wnba.com
 ignite-dev.gleague.nba.com
 ignite-qa.gleague.nba.com
 ignite.gleague.nba.com
@@ -4722,6 +4725,7 @@ notary.aven.com
 admin-portal.api-xperience.com
 africa.visa.com
 askpeopleteam.visa.com
+atmlocatoradmin.visaonline.com
 bd.visa.com
 by.visa.com
 capability.prod.innovexperiments.com
@@ -4737,6 +4741,7 @@ developers.pismo.io
 direct-demo.currencycloud.com
 dwy.visa.com
 ebctest.cybersource.com
+feeschedule.visaonline.com
 forms.cybersource.com
 myvisainfinite.com
 ebc2test.cybersource.com
@@ -4745,6 +4750,7 @@ www.currencycloud.com
 www.myvisacardportal.com
 www.visa.com.az
 www.visa.com.ua
+indiairf.visaonline.com
 lac-visa-payments-day.visa.com
 my.visa.fr
 myanmar.visa.com
@@ -4760,6 +4766,7 @@ test.payworks.io
 testbank.xs2a.com
 vasdemos.visa.com
 vgov.catalogue.digitalcontrolroom.com
+virpcm.visaonline.com
 visa.co.za
 visa.com.au
 visa.com.jm
@@ -23246,6 +23253,7 @@ api-met-kg-genai.tal.deere.com
 api-meubanco.deere.com
 api-pay-qual.deere.com
 api-qual-casemanagement-financeconnect.deere.com
+api-space-viewer-devl.tal.deere.com
 api-trade-mgmt.supplymgmt-tariffs-devl-vpn.use1.e15.c01.johndeerecloud.com
 api-us-devl-e00.deere.com
 api-us-prod-e00.deere.com
@@ -23342,6 +23350,7 @@ bancojohndeere.com.br
 bantotal-ar-cert.deere.com
 bantotal-ar-prod.deere.com
 barcode.johndeereandco.com
+barcodeapi.deere.com
 beaconx.deere.com
 beneficios-feria.com
 benninghoven.co.uk
@@ -23499,6 +23508,7 @@ deere.africa
 deere.asia
 deere.ch
 deere.co.in
+deeremsapi.deere.com
 deeresight-backend.isg-et-tag-qual-floating.us.e01.c01.johndeerecloud.com
 deploy.spark.ai
 dev-api.agrisync.com
@@ -24477,6 +24487,7 @@ soil-health.deere.com
 solutionviewer.deere.com
 sonar13.marketing-devl.us.e06.c01.johndeerecloud.com
 sonarqube.nprd-exco.deere.com
+space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com
 spark.ai
 sparkai.co
 sprayers-ws-dev.bluerivertech.com
@@ -35719,7 +35730,6 @@ swiftfinancial.com
 www.loanbuilder.com
 www.swiftcapital.com
 www.swiftfinancial.com
-mariadb.org
 billingsupport.chaturbate.com
 chaturbate.com
 m.chaturbate.com
@@ -36676,8 +36686,6 @@ www.exact.com
 portal.exoscale.com
 www.exoscale.com
 community.exoscale.com
-service.fing.com
-app.fing.com
 over.fluvius.be
 demo.tendertracker.de
 www.gulp-shop.de
@@ -36689,6 +36697,8 @@ myaccount.parool.nl
 shop.parool.nl
 webwinkel.parool.nl
 www.parool.nl
+app.hex.tech
+hex.tech
 www.kuleuven.be
 humo.be
 myaccount.humo.be
@@ -37521,8 +37531,6 @@ login.teamviewer.com
 telenor.se
 vimla.se
 ownit.se
-thueringer-foerderportal.eu
-login.aufbaubank.de
 www.vfsvisaonline.com
 biometservices.com
 agents.tasheer.com
