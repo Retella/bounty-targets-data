@@ -12647,13 +12647,6 @@
           "ipAddress": null
         },
         {
-          "type": "api",
-          "target": "https://docs.keeper.io/en/keeperpam/commander-cli/overview",
-          "uri": "https://docs.keeper.io/en/keeperpam/commander-cli/overview",
-          "name": "Keeper Commander CLI/SDK",
-          "ipAddress": null
-        },
-        {
           "type": "other",
           "target": "https://www.microsoft.com/en-us/p/keeperchat/9pdqtcpn4kxn#activetab=pivot:overviewtab",
           "uri": "https://www.microsoft.com/en-us/p/keeperchat/9pdqtcpn4kxn#activetab=pivot:overviewtab",
@@ -12679,6 +12672,13 @@
           "target": "https://apps.apple.com/us/app/keeperchat/id1273303729?mt=12",
           "uri": "https://apps.apple.com/us/app/keeperchat/id1273303729?mt=12",
           "name": "KeeperChat for Mac",
+          "ipAddress": null
+        },
+        {
+          "type": "api",
+          "target": "https://docs.keeper.io/en/keeperpam/commander-cli/overview",
+          "uri": "https://docs.keeper.io/en/keeperpam/commander-cli/overview",
+          "name": "Keeper Commander CLI/SDK",
           "ipAddress": null
         }
       ],
@@ -16840,6 +16840,20 @@
           "target": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
           "uri": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718",
           "name": "iOS App",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "https://blog.myfitnesspal.com",
+          "uri": "https://blog.myfitnesspal.com",
+          "name": "Blog",
+          "ipAddress": null
+        },
+        {
+          "type": "website",
+          "target": "https://news.myfitnesspal.com",
+          "uri": "https://news.myfitnesspal.com",
+          "name": "News",
           "ipAddress": null
         },
         {
