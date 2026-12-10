@@ -692,11 +692,6 @@ www.lazada.*sixcountry
 *pachyderm.com*
 *silver-peak.com*
 *zerto.com*
-*.itau
-*.itau.co
-*.itau.com.br
-*.itau.com.pa
-*.userede.com.br
 *.database.dev
 *.aurinkomatkat.fi
 *.cloud.finnair.com
@@ -2979,6 +2974,9 @@ www.paypal-*.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.reserveamerica.com
 *.aspirafocus.com
 *.attentia.be
@@ -3136,7 +3134,6 @@ www.paypal-*.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-www.fing.com*
 *.wpm-payment.co.uk
 *.wpm-payment.com
 *.wpm-pay.co.uk
@@ -3192,6 +3189,15 @@ www.fing.com*
 *.werkenbijkarwei.nl
 *.karweioutletstore.nl
 *.latchapp.com
+*.klubcinema.fr
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
+*.landmarkcinemas.com
+*.mjrtheatres.com
 *.kiwa.com
 *.kiwaimpact.com
 *.kiwa.info
@@ -3203,6 +3209,7 @@ www.fing.com*
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
+*.lansweeper.com
 *.libelle.nl
 *.liferay.com
 *.marionnaud.fr
@@ -3546,6 +3553,13 @@ aqora.naiad.*
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
+*.kwsdose.be
+*.playuzleuven.be
+*.uzleuven.*
+*.mir.uzleuven.be
+*dev.uzleuven.be
+*idp*.uzleuven.be
+*stag*.uzleuven.be
 *.unibas.ch
 *.topperpay.com
 *.optimuscards.com
@@ -3554,6 +3568,8 @@ aqora.naiad.*
 *.vtmgo.be
 *.vlerick.com
 *.deliciousbrains.com
+*.localwp.com
+*.nitropack.io
 *.studiopress.com
 *.wpengine.io
 *.wpesvc.net
