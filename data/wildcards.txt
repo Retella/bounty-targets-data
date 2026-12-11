@@ -3104,6 +3104,7 @@ www.paypal-*.com
 *.dpgmedia.be
 *.dpgmedia.nl
 *.dashlane.com
+*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.digitalocean.com
@@ -3134,6 +3135,7 @@ www.paypal-*.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
+www.fing.com*
 *.wpm-payment.co.uk
 *.wpm-payment.com
 *.wpm-pay.co.uk
@@ -3209,7 +3211,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.lansweeper.com
 *.libelle.nl
 *.liferay.com
 *.marionnaud.fr
@@ -3234,6 +3235,9 @@ sks-*.exo.io
 *.dev.mobilevikings.be
 *.nestle.com
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.inboundrelease.com
 *.certifiedpickup.com
 *.nxtport.com
@@ -3317,6 +3321,8 @@ aqora.naiad.*
 *.app.spacelift.dev
 *.speakap.com
 *.speakap.io
+*.sqills.com
+*.sqills.team
 *.sppfonder.se
 *.storebrandrealestate.se
 *.storebrandfunds.com
@@ -3543,9 +3549,7 @@ aqora.naiad.*
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
