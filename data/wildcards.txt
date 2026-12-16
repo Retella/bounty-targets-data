@@ -1642,7 +1642,6 @@ test*.redoxengine.com
 *.mint.com
 *.quickbooks.com
 *.turbotax.com
-*53.com
 *.indrive.com
 *.indriver.com
 *.indriverapp.com
@@ -3318,8 +3317,6 @@ aqora.naiad.*
 *.app.spacelift.dev
 *.speakap.com
 *.speakap.io
-*.sqills.com
-*.sqills.team
 *.sppfonder.se
 *.storebrandrealestate.se
 *.storebrandfunds.com
@@ -3561,9 +3558,6 @@ aqora.naiad.*
 *idp*.uzleuven.be
 *stag*.uzleuven.be
 *.unibas.ch
-*.topperpay.com
-*.optimuscards.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.vlerick.com
