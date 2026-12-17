@@ -2566,13 +2566,6 @@ www.amazon.*
 *.teamstercardnow.com
 *.theunioncard.com
 *.wikibuy.com
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
-*.snooguts.net
-*.spiketrap.io
 *.merck.com
 *.msd.com
 *.earlywarning.com
@@ -2797,7 +2790,6 @@ www.paypal-*.com
 *.gs.com
 *.gs.de
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.honestdollar.com
 *.marcus.co.uk
@@ -3179,15 +3171,6 @@ sks-*.exo.io
 *.werkenbijkarwei.nl
 *.karweioutletstore.nl
 *.latchapp.com
-*.klubcinema.fr
-*.kinepolis.be
-*.kinepolis.ch
-*.kinepolis.com
-*.kinepolis.fr
-*.kinepolis.lu
-*.kinepolis.nl
-*.landmarkcinemas.com
-*.mjrtheatres.com
 *.kiwa.com
 *.kiwaimpact.com
 *.kiwa.info
@@ -3223,9 +3206,6 @@ sks-*.exo.io
 *.dev.mobilevikings.be
 *.nestle.com
 *.nexuzhealth.*
-*.ninjakiwi.me
-*.nkstatic.com
-*.souparea.com
 *.inboundrelease.com
 *.certifiedpickup.com
 *.nxtport.com
