@@ -808,7 +808,7 @@
     "name": "CoinDCX Vulnerability Disclosure",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 68,
+    "response_efficiency_percentage": 69,
     "submission_state": "open",
     "url": "https://hackerone.com/coindcx_vdp",
     "website": "http://coindcx.com",
@@ -928,7 +928,7 @@
     "name": "Smartsheet (VDP)",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 77,
     "submission_state": "open",
     "url": "https://hackerone.com/smartsheet_vdp",
     "website": "http://www.smartsheet.com",
@@ -6818,7 +6818,7 @@
     "name": "Vanguard",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 70,
+    "response_efficiency_percentage": 71,
     "submission_state": "open",
     "url": "https://hackerone.com/vanguard",
     "website": "http://vanguard.com",
@@ -16489,7 +16489,7 @@
     "name": "Twilio",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 82,
+    "response_efficiency_percentage": 81,
     "submission_state": "open",
     "url": "https://hackerone.com/twilio",
     "website": "https://www.twilio.com/",
@@ -23987,7 +23987,7 @@
     "name": "Regions Financial",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 80,
+    "response_efficiency_percentage": 83,
     "submission_state": "open",
     "url": "https://hackerone.com/regions_financial",
     "website": "http://regions.com",
@@ -33634,7 +33634,7 @@
     "name": "Baird",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 96,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/baird_vdp",
     "website": "http://www.rwbaird.com/",
@@ -34655,7 +34655,7 @@
     "name": "OPPO",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 89,
+    "response_efficiency_percentage": 88,
     "submission_state": "open",
     "url": "https://hackerone.com/oppo_bbp",
     "website": "https://security.oppo.com/en/",
@@ -36733,7 +36733,7 @@
     "name": "Neon",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 81,
+    "response_efficiency_percentage": 82,
     "submission_state": "open",
     "url": "https://hackerone.com/neon_bbp",
     "website": "http://neon.tech",
@@ -37322,7 +37322,7 @@
     "name": "Syfe",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 71,
+    "response_efficiency_percentage": 73,
     "submission_state": "open",
     "url": "https://hackerone.com/syfe_bbp",
     "website": "https://syfe.com",
@@ -37431,7 +37431,7 @@
     "name": "PepsiCo VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 67,
+    "response_efficiency_percentage": 66,
     "submission_state": "open",
     "url": "https://hackerone.com/pepsico_vdp",
     "website": "http://pepsico.com",
@@ -54522,7 +54522,7 @@
     "name": "6sense VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 67,
+    "response_efficiency_percentage": 60,
     "submission_state": "open",
     "url": "https://hackerone.com/6sense-vdp",
     "website": "http://6sense.com",
@@ -71854,7 +71854,7 @@
     "name": "TomTom",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 73,
+    "response_efficiency_percentage": 74,
     "submission_state": "open",
     "url": "https://hackerone.com/tomtom",
     "website": "https://www.tomtom.com/",
@@ -76884,138 +76884,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "allows_bounty_splitting": false,
-    "average_time_to_bounty_awarded": null,
-    "average_time_to_first_program_response": null,
-    "average_time_to_report_resolved": null,
-    "handle": "vectra_ai_vdp",
-    "id": 0,
-    "managed_program": true,
-    "name": "Vectra AI, Inc. (Response)",
-    "offers_bounties": false,
-    "offers_swag": false,
-    "response_efficiency_percentage": 67,
-    "submission_state": "open",
-    "url": "https://hackerone.com/vectra_ai_vdp",
-    "website": "https://www.vectra.ai",
-    "targets": {
-      "in_scope": [
-        {
-          "asset_identifier": "*.vectra-svc.ai",
-          "asset_type": "WILDCARD",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "Vectra domain used for various services, if you have identified something interesting or impactful on this primary domain or on one of the subdomians let us know!",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "*.vectra.ai",
-          "asset_type": "WILDCARD",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "Found something interesting or impactful on our primary or subdomains let us know!",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "api.vectranetworks.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "api.vectranetworks.com - blackbox no authentication\n\nThe api.vectranetworks.com (TCP 443) is used for cloud API queries, i.e.VirusTotal summaries of domain names.\n\nCognito brain appliances upload health information to the Vectra cloud using the existing connection to https://api.vectranetworks.com/. This data contains useful information about system health of the brain, sensors, processes, databases, hardware and environment.\n\nThe health information is automatically sanitized and checked against known baselines.  AI health alerts trigger pessimistically and are often triaged without further action from Vectra or our customers.",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "https://203074349567.uw2.portal.vectra.ai/api",
-          "asset_type": "API",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "metadata.vectranetworks.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "For Vectra customers who have opted-in to sharing detection metadata with Vectra (for the purpose of improving overall detection efficacy), Cognito will connect to metadata.vectranetworks.com to send the detection metadata.\n\nMetadata shared with Vectra over the connection includes anonymized detection and algorithm precursor event details. Personally identifiable information such as IP addresses, internal domain names, usernames, Kerberos services and names, is replaced with a salted hash of that information.\n\nhttps://support.vectra.ai/s/article/KB-VS-1049",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "rp.vectranetworks.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "rp.vectranetworks.com - blackbox\n\nUsed only for Brains deployed in IaaS clouds. Used for authentication and verification (integrity check of the file system).",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "update2.vectranetworks.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "The update2.vectranetworks.com (TCP 443) is used by the appliance to verify the current version number and, if appropriate, download new versions.",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "vectra.ai",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "vpn.vectranetworks.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": "vpn.vectranetworks.com - blackbox no auth\n\nThe vpn.vectranetworks.com is used by the appliances to connect back to Vectra when the appliance VPN is enabled. VPN tries to connect both TCP on port 443 and UDP on port 9970. Either can be successful for the VPN to work. ",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "asset_identifier": "partners.vectra.ai",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": false,
-          "instruction": "OUT OF SCOPE",
-          "integrity_requirement": null,
-          "max_severity": "none"
-        }
-      ]
     }
   },
   {
@@ -83009,7 +82877,7 @@
     "name": "Brightspeed",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 90,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/brightspeed",
     "website": "http://brightspeed.com",
@@ -83416,7 +83284,7 @@
     "name": "Alshaya",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 83,
     "submission_state": "open",
     "url": "https://hackerone.com/alshaya",
     "website": "https://alshaya.com",
@@ -87144,7 +87012,7 @@
     "name": "eero",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 86,
+    "response_efficiency_percentage": 85,
     "submission_state": "open",
     "url": "https://hackerone.com/eero",
     "website": "https://eero.com/",
@@ -88068,7 +87936,7 @@
     "name": "WisdomTree, Inc.",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 88,
+    "response_efficiency_percentage": 89,
     "submission_state": "open",
     "url": "https://hackerone.com/wisdomtree",
     "website": "https://www.wisdomtree.com",
@@ -88189,7 +88057,7 @@
     "name": "PornBox",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 94,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/pornbox",
     "website": "https://pornbox.com",
@@ -167404,7 +167272,7 @@
     "name": "Deribit",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 67,
+    "response_efficiency_percentage": 68,
     "submission_state": "open",
     "url": "https://hackerone.com/deribit",
     "website": "http://test.deribit.com",
@@ -168455,7 +168323,7 @@
     "name": "The Walt Disney Company",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 79,
     "submission_state": "open",
     "url": "https://hackerone.com/disney",
     "website": "https://thewaltdisneycompany.com/",
@@ -172667,7 +172535,7 @@
     "name": "Allegion",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 97,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/allegion",
     "website": "http://allegion.com",
@@ -177416,26 +177284,6 @@
     }
   },
   {
-    "allows_bounty_splitting": false,
-    "average_time_to_bounty_awarded": null,
-    "average_time_to_first_program_response": 0.0,
-    "average_time_to_report_resolved": 24091.0,
-    "handle": "godaddy-vdp",
-    "id": 0,
-    "managed_program": true,
-    "name": "GoDaddy VDP",
-    "offers_bounties": false,
-    "offers_swag": false,
-    "response_efficiency_percentage": 74,
-    "submission_state": "open",
-    "url": "https://hackerone.com/godaddy-vdp",
-    "website": "http://godaddy.com",
-    "targets": {
-      "in_scope": [],
-      "out_of_scope": []
-    }
-  },
-  {
     "allows_bounty_splitting": true,
     "average_time_to_bounty_awarded": 0.0,
     "average_time_to_first_program_response": 0.0,
@@ -177446,7 +177294,7 @@
     "name": "Inspectorio",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 84,
+    "response_efficiency_percentage": 85,
     "submission_state": "open",
     "url": "https://hackerone.com/inspectorio",
     "website": "http://inspectorio.com",
@@ -178061,7 +177909,7 @@
     "name": "Blend Labs",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 91,
+    "response_efficiency_percentage": 92,
     "submission_state": "open",
     "url": "https://hackerone.com/blend-labs",
     "website": "https://blend.com",
@@ -179794,7 +179642,7 @@
     "name": "ServiceNow Disclosure",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 86,
+    "response_efficiency_percentage": 87,
     "submission_state": "open",
     "url": "https://hackerone.com/servicenow-disclosure",
     "website": "https://www.servicenow.com/",
@@ -181617,7 +181465,7 @@
     "name": "KHealth",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 89,
+    "response_efficiency_percentage": 87,
     "submission_state": "open",
     "url": "https://hackerone.com/khealth",
     "website": "https://www.khealth.com",
@@ -183614,17 +183462,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "3ds-amit.staging.cloveronline.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "3ds-mastercard-server.softwareexpress.com.br",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -183636,29 +183473,7 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "3ds-rsa.staging.cloveronline.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "3dscat.softwareexpress.com.br",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "3dsservice1-colorado-springs.staging.cloveronline.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -184087,17 +183902,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "accounts-val.cardconnect.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "accounts.cardpointe.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -184121,17 +183925,6 @@
         },
         {
           "asset_identifier": "accountsuat.cardconnect.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "accountsval.cardconnect.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -184274,17 +184067,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "ada-restaurant-branded-site-colorado-springs.staging.cloveronline.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "addiko-pindelivery-uat.firstdata.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -184297,17 +184079,6 @@
         },
         {
           "asset_identifier": "addiko-pindelivery.firstdata.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "adida-mountain-view1.staging.cloveronline.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -185946,17 +185717,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "api-payeezy.ns1.fiservapis.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "api-qa-payeezy-use4.ns1.fiservapis.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -186045,17 +185805,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "api.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "api.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -186079,17 +185828,6 @@
         },
         {
           "asset_identifier": "api.securehostedpayments.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "api.staging.clover.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -186167,94 +185905,6 @@
         },
         {
           "asset_identifier": "apidev.test-smsservicesnow.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apidev2.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apidev5.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apidev6.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apidev7.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apistg1.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apistg2.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apistg3.dev.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "apistg6.dev.clover.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -187784,17 +187434,6 @@
         },
         {
           "asset_identifier": "bakerssquarestore.wgiftcard.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "bala.staging.cloveronline.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -189400,17 +189039,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "bayarea-007.staging.cloveronline.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "bayatlanticfcu-admin.originate.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -190137,17 +189765,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "billpay.bmoharris.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "billpay41.secure-banking.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -190215,17 +189832,6 @@
         },
         {
           "asset_identifier": "bin.dev.portaldocliente.fiserv.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "bin.w2case.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -191809,17 +191415,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "caixapagamento.w2case.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "cal-ed-dc.cert.fec-dc.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -192678,17 +192273,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "carzspa.staging.cloveronline.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "cashedgeapitesting.ft.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -192701,17 +192285,6 @@
         },
         {
           "asset_identifier": "cashmanagement.bofifederalbank.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "cashtechiq-corpoint.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -193019,29 +192592,7 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "cat-pbc-self-service.gift.solutions",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "cat-pbxinfo-cit.fiservapp.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "cat-rownetv5.firstdataclients.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -213380,29 +212931,7 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://alldata-uat.clover.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://alldata.cashedge.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://alldata.test.deposits.usdigital.bmo.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -214646,17 +214175,6 @@
         },
         {
           "asset_identifier": "http://associatedhealthcarecu-dn.financial-net.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://at.telecash.shop",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -216768,17 +216286,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://billpay-pilot.checkfreeweb.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://billpay-test.amerantbank.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -216802,17 +216309,6 @@
         },
         {
           "asset_identifier": "http://billpay-ui.bankofamerica.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://billpay.1stbankofcolorado.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -216923,17 +216419,6 @@
         },
         {
           "asset_identifier": "http://billpay.dev.fnb-onlinebankingcenter.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://billpay.efirstbank.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -217088,17 +216573,6 @@
         },
         {
           "asset_identifier": "http://billpay.slfcu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://billpay.stage.bmoharris.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -218847,17 +218321,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://bvcreditunion.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://bvcreditunion.originate.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -219925,17 +219388,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cashintegrity-corpoint.fiservapps.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://castlerockbank.onlinebank.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -220355,17 +219807,6 @@
         },
         {
           "asset_identifier": "http://cbsbank.caaweb.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://cbtcares-corpoint.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -221091,17 +220532,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cert.1stadvantage.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://cert.356bank.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -221246,17 +220676,6 @@
         },
         {
           "asset_identifier": "http://cert.boulderdamcu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://cert.cahpcu.org",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -221476,17 +220895,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cert.efcufinancial.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://cert.egefcu.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -221608,17 +221016,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cert.firstokfcu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://cert.fitzsimonscu.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -221707,17 +221104,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cert.gogmfcu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://cert.gplafcu.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -221741,17 +221127,6 @@
         },
         {
           "asset_identifier": "http://cert.grscu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://cert.gscu.org",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -222015,17 +221390,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "http://cert.mocse.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "http://cert.naheola.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -222049,17 +221413,6 @@
         },
         {
           "asset_identifier": "http://cert.ngcu.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://cert.northshorebank.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -222236,17 +221589,6 @@
         },
         {
           "asset_identifier": "http://cert.secny.org",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "http://cert.securityfirstcu.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -267115,29 +266457,7 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "https://agg-uat.api.fiservapps.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "https://aggqa.alldata.cashedge.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "https://alldataconnect-uat.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -267214,17 +266534,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "https://apply.lead.bank",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "https://applybanking.salliemae.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -267270,17 +266579,6 @@
         },
         {
           "asset_identifier": "https://auth.cashedge.com",
-          "asset_type": "URL",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": false,
-          "eligible_for_submission": true,
-          "instruction": null,
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "https://cashbank.cashedge.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -341605,7 +340903,7 @@
     "name": "Costco",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 93,
+    "response_efficiency_percentage": 73,
     "submission_state": "open",
     "url": "https://hackerone.com/costco",
     "website": "http://www.costco.com",
@@ -449999,7 +449297,7 @@
     "name": "HCL Software Inc.",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 100,
+    "response_efficiency_percentage": 50,
     "submission_state": "open",
     "url": "https://hackerone.com/hcl_software",
     "website": "http://hcl-software.com",
@@ -468079,7 +467377,7 @@
     "name": "Instacart",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 79,
     "submission_state": "open",
     "url": "https://hackerone.com/instacart",
     "website": "https://instacart.com",
@@ -470277,7 +469575,7 @@
     "name": "Urban Company",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 94,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/urbancompany",
     "website": "https://www.urbancompany.com",
@@ -473598,7 +472896,7 @@
     "name": "Marriott Bug Bounty Program",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 97,
+    "response_efficiency_percentage": 96,
     "submission_state": "open",
     "url": "https://hackerone.com/marriott",
     "website": "http://www.marriott.com",
@@ -478090,7 +477388,7 @@
     "name": "Flutter UK&I",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 88,
+    "response_efficiency_percentage": 89,
     "submission_state": "open",
     "url": "https://hackerone.com/flutteruki",
     "website": "https://www.flutter.com/our-business/our-divisions",
@@ -479772,7 +479070,7 @@
     "name": "Databricks",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 94,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/databricks",
     "website": "https://databricks.com/",
@@ -487127,7 +486425,7 @@
     "name": "Omise",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 73,
+    "response_efficiency_percentage": 71,
     "submission_state": "open",
     "url": "https://hackerone.com/omise",
     "website": "https://www.omise.co",
@@ -489858,7 +489156,7 @@
     "name": "Plaid",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 82,
+    "response_efficiency_percentage": 83,
     "submission_state": "open",
     "url": "https://hackerone.com/plaid",
     "website": "https://plaid.com",
@@ -498588,7 +497886,7 @@
     "name": "Airtable",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 91,
+    "response_efficiency_percentage": 90,
     "submission_state": "open",
     "url": "https://hackerone.com/airtable",
     "website": "https://staging.airtable.com/",
@@ -502941,7 +502239,7 @@
     "name": "SpaceXSI",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 80,
+    "response_efficiency_percentage": 81,
     "submission_state": "open",
     "url": "https://hackerone.com/spacexsi",
     "website": "https://spacexsi.com",
@@ -505029,7 +504327,7 @@
     "name": "Concrete CMS",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 82,
+    "response_efficiency_percentage": 83,
     "submission_state": "open",
     "url": "https://hackerone.com/concretecms",
     "website": "https://www.concretecms.org",
