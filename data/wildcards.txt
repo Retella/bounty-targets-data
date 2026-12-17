@@ -3179,6 +3179,15 @@ sks-*.exo.io
 *.werkenbijkarwei.nl
 *.karweioutletstore.nl
 *.latchapp.com
+*.klubcinema.fr
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
+*.landmarkcinemas.com
+*.mjrtheatres.com
 *.kiwa.com
 *.kiwaimpact.com
 *.kiwa.info
@@ -3214,6 +3223,9 @@ sks-*.exo.io
 *.dev.mobilevikings.be
 *.nestle.com
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.inboundrelease.com
 *.certifiedpickup.com
 *.nxtport.com
