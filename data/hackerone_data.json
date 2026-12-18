@@ -2092,7 +2092,7 @@
     "name": "Agoda Public",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 86,
+    "response_efficiency_percentage": 87,
     "submission_state": "open",
     "url": "https://hackerone.com/agoda-public",
     "website": "https://www.agoda.com/",
@@ -16139,7 +16139,7 @@
     "name": "Cognition",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 56,
+    "response_efficiency_percentage": 57,
     "submission_state": "open",
     "url": "https://hackerone.com/cognition",
     "website": "https://cognition.ai",
@@ -27347,7 +27347,7 @@
     "name": "Hyland Software",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 54,
+    "response_efficiency_percentage": 55,
     "submission_state": "open",
     "url": "https://hackerone.com/hyland_software",
     "website": "http://hyland.com",
@@ -37224,7 +37224,7 @@
     "name": "Recreation.gov",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 71,
+    "response_efficiency_percentage": 76,
     "submission_state": "open",
     "url": "https://hackerone.com/recreation_gov_vdp",
     "website": "https://www.recreation.gov/",
@@ -71360,7 +71360,7 @@
     "name": "Klarna",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 79,
     "submission_state": "open",
     "url": "https://hackerone.com/klarna",
     "website": "https://klarna.com",
@@ -81388,6 +81388,17 @@
           "max_severity": "high"
         },
         {
+          "asset_identifier": "https://ebctest.cybersource.com/oauth",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "https://ebctest.cybersource.com/oms",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -85990,7 +86001,7 @@
     "name": "SIX Group",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 79,
+    "response_efficiency_percentage": 78,
     "submission_state": "open",
     "url": "https://hackerone.com/six-group",
     "website": "https://six-group.com",
@@ -88057,7 +88068,7 @@
     "name": "PornBox",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 95,
+    "response_efficiency_percentage": 94,
     "submission_state": "open",
     "url": "https://hackerone.com/pornbox",
     "website": "https://pornbox.com",
@@ -88122,7 +88133,7 @@
     "name": "TRON DAO",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 70,
+    "response_efficiency_percentage": 69,
     "submission_state": "open",
     "url": "https://hackerone.com/tron_dao",
     "website": "http://tron.network",
@@ -105613,7 +105624,7 @@
     "name": "City of Los Angeles",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 63,
+    "response_efficiency_percentage": 64,
     "submission_state": "open",
     "url": "https://hackerone.com/city_of_los_angeles_vdp",
     "website": "http://lacity.org",
@@ -165667,7 +165678,7 @@
     "name": "Palantir Public",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 63,
+    "response_efficiency_percentage": 64,
     "submission_state": "open",
     "url": "https://hackerone.com/palantir_public",
     "website": "https://palantir.com",
@@ -169675,7 +169686,7 @@
     "name": "Vodafone",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 92,
+    "response_efficiency_percentage": 93,
     "submission_state": "open",
     "url": "https://hackerone.com/vodafone",
     "website": "http://vodafone.com",
@@ -175241,7 +175252,7 @@
     "name": "Wickr",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 54,
+    "response_efficiency_percentage": 52,
     "submission_state": "open",
     "url": "https://hackerone.com/wickr",
     "website": "http://www.wickr.com",
@@ -177294,7 +177305,7 @@
     "name": "Inspectorio",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 85,
+    "response_efficiency_percentage": 84,
     "submission_state": "open",
     "url": "https://hackerone.com/inspectorio",
     "website": "http://inspectorio.com",
@@ -179696,7 +179707,7 @@
     "name": "Zurich Insurance",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 65,
+    "response_efficiency_percentage": 67,
     "submission_state": "open",
     "url": "https://hackerone.com/zurich-insurance",
     "website": "http://zurich.com",
@@ -184771,7 +184782,40 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "agentos-dr.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "agentos-test.fiserv.io",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "agentos-ul.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "agentos.fiserv.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -187554,6 +187598,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "atmcommander-uat.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "atsapi.firstdata.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -188819,7 +188874,62 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "bankinghub-aws-cert.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "bankinghub-aws-dev.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "bankinghub-aws-qa.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "bankinghub-aws-test.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "bankinghub-aws-uat.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "bankinghub-aws.fiservapis.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -195980,6 +196090,28 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "cert-agentos-ul.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "cert-agentos.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "cert-alws-x-usc1.ns1.fiservapis.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -196299,6 +196431,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "cert-lift.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "cert-mdes-latam.fiservsoa.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -196333,6 +196476,28 @@
         },
         {
           "asset_identifier": "cert-niah.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "cert-ondemandreport.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "cert-ondemandreport.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -196432,6 +196597,17 @@
         },
         {
           "asset_identifier": "cert-self-serve-ui.catalyst.clover.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "cert-tryagentos.fiserv.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -199072,6 +199248,17 @@
         },
         {
           "asset_identifier": "cohnrestaurantsstore.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "coldstonecreamery.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -201766,6 +201953,28 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "dairyqueen-ca.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "dairyqueen.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "dairyqueen.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -202844,6 +203053,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "dev.appstore.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "dev.fimu.me",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -203064,6 +203284,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "dierbergs.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "dierbergs.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -203230,6 +203461,17 @@
         },
         {
           "asset_identifier": "discover.test3.3ds.firstdata.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "disney.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -203846,6 +204088,17 @@
         },
         {
           "asset_identifier": "dominioncert.olbanking.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "dominos.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -205111,6 +205364,17 @@
         },
         {
           "asset_identifier": "eddiev.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "eddievs.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -206893,6 +207157,28 @@
         },
         {
           "asset_identifier": "familybankonline-p2.onlinebank.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "familyexpress.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "famousdaves.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -213273,6 +213559,17 @@
         },
         {
           "asset_identifier": "goldenrulecu-dc.cert.fec-dc.fiservapps.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "golfnow.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -273871,6 +274168,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "inspirebrands.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "inspirebrands.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -275455,6 +275763,138 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "kg-fts-pub-dev.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-fts-pub-qa.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-fts-pub-test.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-fts-pub-uat.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-gbs-pub-dev.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-gbs-pub-qa.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-gbs-pub-test.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-gbs-pub-uat.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-shr-pub-dev.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-shr-pub-qa.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-shr-pub-test.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "kg-shr-pub-uat.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "kingstonnationalbank-p2.onlinebank.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -276863,6 +277303,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "lift.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "lincolnsdacu-dc.cert.fec-dc.fiservapps.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -277017,6 +277468,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "localfavorite.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "localfavorite.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -277161,6 +277623,17 @@
         },
         {
           "asset_identifier": "longhorn.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "longhornsteakhouse.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -277689,6 +278162,17 @@
         },
         {
           "asset_identifier": "madonotcall-dr.govconnect.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "maggianos.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -282979,6 +283463,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "neimanmarcus.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "neimanmarcus.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -284992,6 +285487,28 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "ondemandreport.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "ondemandreport.fiservapps.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "oneazcu.caaweb.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -285279,6 +285796,17 @@
         },
         {
           "asset_identifier": "onlinetest.sawyersavings.bank",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "ontheborder.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -286103,6 +286631,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "panerabread.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "panerabread.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -286159,6 +286698,17 @@
         },
         {
           "asset_identifier": "paninnis.cloveronline.com.au",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "papamurphys.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -287588,6 +288138,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "pfchangs.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "pfchangs.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -287732,6 +288293,17 @@
         },
         {
           "asset_identifier": "pinefcu-dc.cert.fec-dc.fiservapps.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "pinkberry.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -288776,7 +289348,29 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "popeyes.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "popeyes.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "popeyesca.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -291361,6 +291955,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "racetrac.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "rad-pinpad.paysecure.acculynk.net",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -291725,6 +292330,17 @@
         },
         {
           "asset_identifier": "redlobster.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "redlobsterca.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -293517,7 +294133,29 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "ruthschris.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "ruthschris.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "ruthschrisca.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -294056,6 +294694,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "saucepizzaandwine.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "saucepizzaandwine.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -294431,6 +295080,17 @@
         },
         {
           "asset_identifier": "sd3fcu.originate.fiservapps.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "seasons52.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -295223,6 +295883,17 @@
         },
         {
           "asset_identifier": "sgtspos.firstdata.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "shadymaple.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -299831,6 +300502,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "tacotime.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "tacotime.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300348,6 +301030,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-acehardware.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-allenbrothers.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300414,6 +301107,28 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-bestbuy.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-blackriflecoffee.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-bose.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300447,6 +301162,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-buffalowildwings.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-buffalowildwings.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300470,6 +301196,17 @@
         },
         {
           "asset_identifier": "test-chevron.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-chuys.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -300645,7 +301382,40 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-deltaco.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-disney.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-dr-staging.ipg-online.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-dunkin.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -300700,6 +301470,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-fogodechao.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-gordmans.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300744,6 +301525,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-hotelplanner.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-iherb.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300767,6 +301559,17 @@
         },
         {
           "asset_identifier": "test-jackinthebox.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-jcp.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -300811,6 +301614,17 @@
         },
         {
           "asset_identifier": "test-mellowmushroom.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-mimiscafe.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -300876,6 +301690,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-peiwei.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-petsmart.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300888,6 +301713,17 @@
         },
         {
           "asset_identifier": "test-petsmartca.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-pfchangs.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -300964,6 +301800,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-sobeys.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-spafinder.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -300987,6 +301834,17 @@
         },
         {
           "asset_identifier": "test-sprouts.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-stonewoodgrill.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -301030,6 +301888,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "test-tacobell.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "test-thorntons.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -301042,6 +301911,17 @@
         },
         {
           "asset_identifier": "test-thorntonsstore.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-tommyhilfiger.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -301086,6 +301966,28 @@
         },
         {
           "asset_identifier": "test-vt.natwestpayments.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-wafflehouse.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "test-wendys.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -302812,6 +303714,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "tryagentos.fiserv.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "tscbank.olbanking.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -303055,6 +303968,17 @@
         },
         {
           "asset_identifier": "uat-fimu-x-use4.ns1.fiservapis.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "uat.appstore.fiserv.com",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -305705,6 +306629,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "ushg.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "ushg.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -305860,6 +306795,17 @@
         },
         {
           "asset_identifier": "vahlyonsefcu.originate.fiservapps.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "valero.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -306212,6 +307158,17 @@
         },
         {
           "asset_identifier": "villagebankonline-p2.onlinebank.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "villageinn.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -307674,6 +308631,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "wetzelspretzels.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "wetzelspretzels.wgiftcard.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -307949,6 +308917,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "willysmexicanagrill.gift.solutions",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "wilmingtonsavings-p2.onlinebank.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -307961,6 +308940,17 @@
         },
         {
           "asset_identifier": "winco.wgiftcard.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "wincofoods.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -310051,6 +311041,17 @@
         },
         {
           "asset_identifier": "yampavalleybank-p2.onlinebank.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "yardhouse.gift.solutions",
           "asset_type": "URL",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -314058,6 +315059,17 @@
           "eligible_for_submission": true,
           "instruction": null,
           "integrity_requirement": "medium",
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "api-lotus.deere.com",
+          "asset_type": "URL",
+          "availability_requirement": "low",
+          "confidentiality_requirement": "medium",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": "low",
           "max_severity": "critical"
         },
         {
@@ -325245,6 +326257,17 @@
           "eligible_for_submission": true,
           "instruction": null,
           "integrity_requirement": "not_defined",
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "pegacsfscert.deere.com",
+          "asset_type": "URL",
+          "availability_requirement": "medium",
+          "confidentiality_requirement": "medium",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": "medium",
           "max_severity": "critical"
         },
         {
@@ -350446,13 +351469,13 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "*.link.co",
-          "asset_type": "URL",
+          "asset_identifier": "*.link.com",
+          "asset_type": "WILDCARD",
           "availability_requirement": null,
           "confidentiality_requirement": null,
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
-          "instruction": "Link is a simple and secure way to pay in one click on tens of thousands of sites. Save your payment information with Link the first time you check out. Link will autofill your saved card details and shipping addresses for all future purchases on Link-supported sites. Users can manage their saved information on the link.co website.\n\nLanding page: https://link.com\nMain application: https://app.link.com\nSupport page: https://support.link.com",
+          "instruction": "Public support and other unlisted Link subdomains. app.link.com, app.onelink.com,\nand crypto.link.com are separate Core Platform targets.",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -350782,7 +351805,7 @@
           "confidentiality_requirement": "not_defined",
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
-          "instruction": "This target covers only these supported Stripe-maintained packages:\n* link-cli\n* purl\n* Supported MPP implementations, including mpp-rb, mpp-java, and mpp-rs\n* pg-schema-diff\n\nTesting must use researcher-owned accounts, repositories, credentials, databases, and data. Do not test against Stripe internal or third-party production systems.\n\nInclude the affected package and version, the supported security boundary, required configuration or prior access, exact reproduction steps, and concrete observed impact.\n\nFor pg-schema-diff, use a researcher-controlled PostgreSQL environment. Eligibility requires a demonstrated crossing between an unprivileged database role and the privileged migration operator.\n\nReports demonstrating only conditional or local impact may qualify at a lower severity. Hypothetical credential, code-execution, or financial impact without the required complete attack path does not establish that outcome.",
+          "instruction": "This target covers only these supported Stripe-maintained packages:\n* link-cli\n* purl\n* Supported MPP implementations, including mpp-rb, mpp-java, and mpp-rs\n\nTesting must use researcher-owned accounts, repositories, credentials, databases, and data. Do not test against Stripe internal or third-party production systems.\n\nInclude the affected package and version, the supported security boundary, required configuration or prior access, exact reproduction steps, and concrete observed impact.\n\nReports demonstrating only conditional or local impact may qualify at a lower severity. Hypothetical credential, code-execution, or financial impact without the required complete attack path does not establish that outcome.\n\nThis target does not include pg-schema-diff or other unlisted Stripe-maintained repositories.",
           "integrity_requirement": "not_defined",
           "max_severity": "critical"
         },
@@ -350930,6 +351953,28 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "app.link.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Authenticated Link application for non-UK consumers and accounts. Testing must\nuse researcher-owned accounts and data only.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "app.onelink.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Authenticated UK Onelink application and regional equivalent of app.link.com.\nTesting must use researcher-owned accounts and data only.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "app.taxjar.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -350952,6 +351997,17 @@
           "max_severity": "critical"
         },
         {
+          "asset_identifier": "crypto.link.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Stripe-hosted fiat-to-crypto onramp. Apply the hosted-onramp testing constraints.\nThe broader Stripe fiat-to-crypto onramp product target remains separately eligible.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "files.stripe.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -350970,6 +352026,17 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": "https://stripe.com/docs/js\n\nSample Stripe.js application: https://github.com/stripe-samples/accept-a-card-payment",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "link.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Public Link landing surface. Exact authenticated and transactional Link targets are separately listed.",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -351027,6 +352094,17 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
           "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "*.link.co",
+          "asset_type": "OTHER",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "Legacy Link hostname selector. Current supported application targets use app.link.com and app.onelink.com.",
           "integrity_requirement": null,
           "max_severity": "none"
         },
@@ -454884,7 +455962,7 @@
     "name": "SHEIN",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 69,
+    "response_efficiency_percentage": 70,
     "submission_state": "open",
     "url": "https://hackerone.com/shein",
     "website": "http://shein.com",
@@ -455605,7 +456683,7 @@
     "name": "Faraday, Inc.",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 94,
+    "response_efficiency_percentage": 93,
     "submission_state": "open",
     "url": "https://hackerone.com/faraday_inc",
     "website": "https://faraday.ai",
@@ -475680,7 +476758,7 @@
     "name": "Credit Karma",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 97,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/creditkarma",
     "website": "https://creditkarma.com",
@@ -482058,7 +483136,7 @@
     "name": "Flipkart",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 76,
+    "response_efficiency_percentage": 74,
     "submission_state": "open",
     "url": "https://hackerone.com/flipkart",
     "website": "https://flipkart.com",
@@ -482739,7 +483817,7 @@
     "name": "PayPal",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 91,
+    "response_efficiency_percentage": 90,
     "submission_state": "open",
     "url": "https://hackerone.com/paypal",
     "website": "http://paypal.com/",
@@ -483311,7 +484389,7 @@
     "name": "Chaturbate",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 66,
+    "response_efficiency_percentage": 67,
     "submission_state": "open",
     "url": "https://hackerone.com/chaturbate",
     "website": "https://chaturbate.com",
@@ -484769,7 +485847,7 @@
     "name": "Flutter UK&I",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 88,
+    "response_efficiency_percentage": 89,
     "submission_state": "open",
     "url": "https://hackerone.com/flutteruki",
     "website": "https://www.flutter.com/our-business/our-divisions",
@@ -487540,7 +488618,7 @@
     "name": "Goldman Sachs",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 93,
+    "response_efficiency_percentage": 94,
     "submission_state": "open",
     "url": "https://hackerone.com/goldmansachs",
     "website": "https://www.goldmansachs.com/",
@@ -490807,7 +491885,7 @@
     "name": "Sony",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 94,
+    "response_efficiency_percentage": 95,
     "submission_state": "open",
     "url": "https://hackerone.com/sony",
     "website": "http://www.sony.com",
@@ -491266,7 +492344,7 @@
     "name": "Bitwarden",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 100,
+    "response_efficiency_percentage": 99,
     "submission_state": "open",
     "url": "https://hackerone.com/bitwarden",
     "website": "https://bitwarden.com/",
@@ -499855,7 +500933,7 @@
     "name": "Rockstar Games",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 84,
+    "response_efficiency_percentage": 85,
     "submission_state": "open",
     "url": "https://hackerone.com/rockstargames",
     "website": "http://www.rockstargames.com/",
@@ -503113,7 +504191,7 @@
     "name": "KAYAK",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 92,
+    "response_efficiency_percentage": 91,
     "submission_state": "open",
     "url": "https://hackerone.com/kayak",
     "website": "https://www.kayak.com",
@@ -503597,7 +504675,7 @@
     "name": "Shopify",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 36,
+    "response_efficiency_percentage": 37,
     "submission_state": "open",
     "url": "https://hackerone.com/shopify",
     "website": "https://www.shopify.com",
@@ -507610,7 +508688,7 @@
     "name": "Uber",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 80,
+    "response_efficiency_percentage": 79,
     "submission_state": "open",
     "url": "https://hackerone.com/uber",
     "website": "https://www.uber.com",
@@ -509147,7 +510225,7 @@
     "name": "GitLab",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 89,
+    "response_efficiency_percentage": 90,
     "submission_state": "open",
     "url": "https://hackerone.com/gitlab",
     "website": "https://about.gitlab.com",
