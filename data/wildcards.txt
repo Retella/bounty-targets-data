@@ -1961,17 +1961,7 @@ info*semtech.com
 *.latamairlines.com
 *.latampass.cl
 *.latampass.com
-*.atlantichealthvirtualcare.org
-*.csconnect.org
-*.hhc247.org
-*.hmh247.org
 *.khealth-test.com
-*.mgbcareconnect.org
-*.northwellprimarycarenow.com
-*.novanthealthvirtualprimarycare.org
-*.pennmedicine.connect-visit.com
-*.primarycareondemand.mayoclinic.org
-*.uvahealthpcod.org
 *.khealth.com
 *.jetblue.com
 *.nic.uk
