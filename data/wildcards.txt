@@ -149,6 +149,10 @@ prod-*.nu.com.co
 *.aips-internal.com
 *.prd.aser.simplisafe.com
 *.prd.webapps.simplisafe.com
+*.sc-auth.net
+*.skin.club
+*.cs2.club
+*.usc-auth.net
 *.skyscanner.net
 *.soundcloud.org
 *.s-cloud.net
@@ -2303,6 +2307,10 @@ www.paypal-*.com
 *.buhlergroup.cn
 *.buhlergroup.io
 *.buhlertest.ch
+*.ticketing.cm.com
+*.appmiral.com
+*.cm.com
+*.cmtelecom.com
 *.canadapost.ca
 *.aws.canadapost-postescanada.ca
 *.azcpggpc.ca
@@ -2803,9 +2811,7 @@ aqora.naiad.*
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
