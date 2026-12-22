@@ -10221,6 +10221,13 @@
           "uri": "https://github.com/freedomofpress/securedrop-client",
           "name": "https://github.com/freedomofpress/securedrop-client",
           "ipAddress": null
+        },
+        {
+          "type": "other",
+          "target": "https://github.com/freedomofpress/dangerzone",
+          "uri": "https://github.com/freedomofpress/dangerzone",
+          "name": "Dangerzone",
+          "ipAddress": null
         }
       ],
       "out_of_scope": []
@@ -25042,34 +25049,6 @@
         },
         {
           "type": "website",
-          "target": "https://tria.ge",
-          "uri": "https://tria.ge",
-          "name": "https://tria.ge",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://id.recordedfuture.com",
-          "uri": "https://id.recordedfuture.com",
-          "name": "id.recordedfuture.com",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://hatching.io",
-          "uri": "https://hatching.io",
-          "name": "hatching.io",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "https://geminiadvisory.io",
-          "uri": "https://geminiadvisory.io",
-          "name": "geminiadvisory.io",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
           "target": "https://app.recordedfuture.com",
           "uri": "https://app.recordedfuture.com",
           "name": "app.recordedfuture.com",
@@ -25083,6 +25062,20 @@
           "ipAddress": ""
         },
         {
+          "type": "website",
+          "target": "https://id.recordedfuture.com",
+          "uri": "https://id.recordedfuture.com",
+          "name": "id.recordedfuture.com",
+          "ipAddress": ""
+        },
+        {
+          "type": "api",
+          "target": "https://mcp.recordedfuture.com",
+          "uri": "https://mcp.recordedfuture.com",
+          "name": "Recorded Future MCP",
+          "ipAddress": null
+        },
+        {
           "type": "ios",
           "target": "https://apps.apple.com/us/app/recorded-future/id1435597894",
           "uri": "https://apps.apple.com/us/app/recorded-future/id1435597894",
@@ -25094,6 +25087,27 @@
           "target": "https://play.google.com/store/apps/details?id=com.recordedfuture.mobile&hl=en_US",
           "uri": "https://play.google.com/store/apps/details?id=com.recordedfuture.mobile&hl=en_US",
           "name": "Recorded Future Android",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
+          "target": "https://hatching.io",
+          "uri": "https://hatching.io",
+          "name": "hatching.io",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
+          "target": "https://tria.ge",
+          "uri": "https://tria.ge",
+          "name": "https://tria.ge",
+          "ipAddress": ""
+        },
+        {
+          "type": "website",
+          "target": "https://geminiadvisory.io",
+          "uri": "https://geminiadvisory.io",
+          "name": "geminiadvisory.io",
           "ipAddress": ""
         },
         {
@@ -25164,13 +25178,6 @@
           "target": "https://portal.riskrecon.eu",
           "uri": "https://portal.riskrecon.eu",
           "name": "Riskrecon Portal EU",
-          "ipAddress": null
-        },
-        {
-          "type": "api",
-          "target": "https://mcp.recordedfuture.com",
-          "uri": "https://mcp.recordedfuture.com",
-          "name": "Recorded Future MCP",
           "ipAddress": null
         }
       ],
@@ -31235,33 +31242,6 @@
           "ipAddress": null
         }
       ]
-    }
-  },
-  {
-    "name": "Unisys Managed Bug Bounty Engagement",
-    "url": "https://bugcrowd.com/engagements/unisys-mbb-og",
-    "allows_disclosure": false,
-    "managed_by_bugcrowd": true,
-    "safe_harbor": "full",
-    "max_payout": 4500,
-    "targets": {
-      "in_scope": [
-        {
-          "type": "website",
-          "target": "http://unisys.com/",
-          "uri": "http://unisys.com/",
-          "name": "*.unisys.com",
-          "ipAddress": ""
-        },
-        {
-          "type": "website",
-          "target": "http://unifysquare.com/",
-          "uri": "http://unifysquare.com/",
-          "name": "*.unifysquare.com",
-          "ipAddress": ""
-        }
-      ],
-      "out_of_scope": []
     }
   },
   {
