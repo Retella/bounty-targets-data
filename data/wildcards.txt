@@ -2246,9 +2246,6 @@ www.paypal-*.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.reserveamerica.com
 *.aspirafocus.com
 *.attentia.be
@@ -2475,7 +2472,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.lansweeper.com
 *.libelle.nl
 *.liferay.com
 *.marionnaud.fr
@@ -2498,8 +2494,6 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
 *.nestle.com
 *.nexuzhealth.*
 *.inboundrelease.com
@@ -2807,9 +2801,7 @@ aqora.naiad.*
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -2817,9 +2809,6 @@ aqora.naiad.*
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.topperpay.com
-*.optimuscards.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.vlerick.com
