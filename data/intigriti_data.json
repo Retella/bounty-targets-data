@@ -3662,265 +3662,6 @@
     }
   },
   {
-    "id": "e540980d-b56e-4956-afff-f914653a4f6e",
-    "name": "Dropbox Bug Bounty",
-    "company_handle": "dropbox",
-    "handle": "dropbox",
-    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 10000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "api.dropbox.com",
-          "description": "Dropbox Public API",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "Dropbox.com",
-          "description": "Dropbox Core Web Application",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "HelloSign.com",
-          "description": "HelloSign (now Dropbox Sign)",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "sign.dropbox.com",
-          "description": "Sign by Dropbox (formerly HelloSign)",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "ios",
-          "endpoint": "1080074001",
-          "description": "Dropbox EMM iOS Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "327630330",
-          "description": "Dropbox iOS Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "app.Reclaim.ai",
-          "description": "Reclaim.ai Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.android",
-          "description": "Dropbox Android Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "docsend.com",
-          "description": "Docsend Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Desktop Application",
-          "description": "Dropbox for MacOS and PC",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "dropbox.com/paper",
-          "description": "Paper by Dropbox Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "HelloFax.com",
-          "description": "HelloFax Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.docsend.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropbox.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxer.net",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxforum.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxpartners.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hellofax.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hellosign.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.helloworks.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.reclaim.ai",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dash.ai",
-          "description": null,
-          "impact": "No Bounty"
-        },
-        {
-          "type": "ios",
-          "endpoint": "6450553960",
-          "description": "Dash by Dropbox iOS Application",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.dash",
-          "description": "Dash by Dropbox Android Application",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "url",
-          "endpoint": "dash.ai",
-          "description": "Web Browser Extension",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": "dash.dropbox.com",
-          "description": "Dash by Dropbox MacOS and PC",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.tigrisdata.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.tigrisdata.io",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "ios",
-          "endpoint": "1126623662",
-          "description": "Paper by Dropbox iOS Application",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Boxcryptor",
-          "description": "Including: \n\n*.boxcryptor.com",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.paper",
-          "description": "Paper by Dropbox Android Application",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community-dev.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community-stage.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Capture macOS Desktop App",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Capture Windows Desktop App",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Passwords",
-          "description": "Including:\n\niOS and Android Applications",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Formswift",
-          "description": "Including:\n\n*.formswift.com",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "replay.dropbox.com",
-          "description": "Dropbox Replay is undergoing a planned deprecation and replacement. The current Replay application and its associated APIs are out of scope until the new version is released.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "b31aef04-c63f-429f-b965-f92c94e5eec3",
     "name": "Dropbox Vulnerability Disclosure Program ",
     "company_handle": "dropbox",
@@ -3952,6 +3693,61 @@
           "type": "other",
           "endpoint": "Third-party systems or domains referencing Dropbox",
           "description": "Before testing or reporting a vulnerability, confirm that the target asset is owned or managed by Dropbox. Terms like “Dropbox-compatible” do not mean Dropbox controls the system. If you're unsure, contact the program team to avoid interacting with assets outside of scope at bugbounty@dropbox.com.",
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2b664acb-80d4-4edb-9fcc-bcc562987f92",
+    "name": "Dstny",
+    "company_handle": "dstny",
+    "handle": "dstnybugbounty",
+    "url": "https://www.intigriti.com/programs/dstny/dstnybugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 270,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "other",
+          "endpoint": "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298",
+          "description": "Sizable list of the Tier 1 domains, IP ranges, and other. The full scope of Tier 1/2/3/no-bounty/out-of-scope domains can be found [here](https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=744529838#gid=744529838).\nPlease double-check the out-of-scope domains before submitting a report.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "other",
+          "endpoint": "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877",
+          "description": "Sizable list of the Tier 2 domains, IP ranges, and other. The full scope of Tier 1/2/3/no-bounty/out-of-scope domains can be found [here](https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=744529838#gid=744529838).\nPlease double-check the out-of-scope domains before submitting a report.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194",
+          "description": "Sizable list of the Tier 3 domains, IP ranges, and other. The full scope of Tier 1/2/3/no-bounty/out-of-scope domains can be found [here](https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=744529838#gid=744529838).\nPlease double-check the out-of-scope domains before submitting a report.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "other",
+          "endpoint": "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238",
+          "description": "Domains in this scope won't lead to a bounty, but we welcome submissions.",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "other",
+          "endpoint": "https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1370437389#gid=1370437389",
+          "description": "These domains are entirely out-of-scope.",
           "impact": "Out of scope"
         }
       ]
@@ -8816,121 +8612,6 @@
     }
   },
   {
-    "id": "2a8404d4-25b6-45f4-96b5-be2b2aea01d1",
-    "name": "Nexuzhealth",
-    "company_handle": "nexuzhealth",
-    "handle": "nexuzhealth",
-    "url": "https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 50,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.cpv",
-          "description": "[CPV](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.cpv)\nThis application is only to be used by personnel responsible for transport of patients. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.kws",
-          "description": "[KWS Companion](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.kws)\nThis application is only to be used by healthcare professionals. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "be.nexuzhealth.mobile.mynexuz",
-          "description": "[mynexuzhealth](https://play.google.com/store/apps/details?id=be.nexuzhealth.mobile.mynexuz)\nThis application is intended to be used by patients in order to consult their medical data, their doctors appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "kws-companion/id1342124012",
-          "description": "[KWS Companion](https://apps.apple.com/be/app/kws-companion/id1342124012)\nThis application is only to be used by healthcare professionals. No logon information will be given.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "mynexuz.be",
-          "description": "This website is intended to be used by patients in order to consult their private data, their doctors & appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "mynexuzhealth/id1459856321",
-          "description": "[mynexuzhealth](https://apps.apple.com/be/app/mynexuzhealth/id1459856321)\nThis application is intended to be used by patients in order to consult their medical data, their doctors appointments and more. Login: see below.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "liquidfiles.nexuzhealth.com",
-          "description": "Our large and secure file transfer solution",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.nexuzhealth.*",
-          "description": null,
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "static.nexuzhealth.com",
-          "description": "Please check the UZ Leuven public program.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "android",
-          "endpoint": "pro.nexuzhealth.hn",
-          "description": "Android App: nexuzhealth pro",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "nexuzhealth.atlassian.net",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "ios",
-          "endpoint": "nexuzhealth-pro/id1623165353",
-          "description": "iOS App: nexuzhealth pro",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "media.nexuzhealth.be",
-          "description": "Please check the **UZ Leuven** public program",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "idp-contact.nexuzhealth.be",
-          "description": "Please check the **UZ Leuven** public program",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.nexuzhealth.pro",
-          "description": "Platform for healthcare providers (nexuzhealth pro)",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "d489d81f-6b42-4ef1-b7f8-f16d9b404621",
     "name": "Nexuzhealth VDP",
     "company_handle": "nexuzhealth",
@@ -9377,6 +9058,157 @@
         {
           "type": "wildcard",
           "endpoint": "*.vectus.in",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "694f3e58-f408-4a3f-8e2a-1b562650399a",
+    "name": "Personio",
+    "company_handle": "personio",
+    "handle": "personio",
+    "url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 5000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.app.personio-dev.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.app.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.personio-internal.de",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.personio.tools",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.personio-dev.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.personio.de",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.personiowhistleblowing.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://hug.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://sec-test-<intigriti handle>-<nn>.personio.de",
+          "description": "Please see FAQ for creation instructions",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.personio.com/free-trial/",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.personio.de/kostenlos-testen/",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://community.personio.com",
+          "description": "This is a feature outsourced to [Gainsight](https://www.gainsight.com/).\nPlease use [their Vulnerability Disclosure Program](https://www.gainsight.com/security/vulnerability-disclosure-program/) for any findings, but feel free to drop a submission here if its a `Critical` finding that direcly entails a High impact to Personio.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "Other assets owned by Personio",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.circula.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": " www.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "personio.slack.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "statuspage.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "support.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.personio.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.personio.es",
           "description": null,
           "impact": "Out of scope"
         }
@@ -13818,109 +13650,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "3219ed72-e563-458d-aafd-9ce8ca4e3087",
-    "name": "VRT",
-    "company_handle": "vrtnv",
-    "handle": "vrtnv",
-    "url": "https://www.intigriti.com/programs/vrtnv/vrtnv/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "other",
-          "endpoint": "API's",
-          "description": "*  vrt.be/vrtnu-api/graphql/v1\n*  vrt.be/vrtnu-api/graphql/public/v1\n*  vrtnws-api.vrt.be\n*  api.sporza.be",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Sockets",
-          "description": "* wss://messaging.vrt.be/",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Mobile Applications",
-          "description": "[VRT MAX iOS App](https://apps.apple.com/us/app/vrt-max/id1337574835)\n[VRT MAX Android App](https://play.google.com/store/apps/details?id=be.vrt.vrtnu)\n[VRT NWS iOS App](https://apps.apple.com/us/app/vrt-nws/id952769219)\n[VRT NWS Android App](https://play.google.com/store/apps/details?id=be.vrt.mobile.android.deredactie)\n[Sporza iOS App](https://apps.apple.com/us/app/sporza/id878339906)\n[Sporza Android App](https://play.google.com/store/apps/details?id=com.fwc2014.vrt.and)\n[Ketnet Junior iOS App](https://apps.apple.com/us/app/ketnet-junior/id1001982587)\n[Ketnet Junior Android App](https://play.google.com/store/apps/details?id=be.vrt.ketnet.ketnetjr)",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "player.vrt.be",
-          "description": "Mediaplayer implementation.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "profiel.vrt.be",
-          "description": "VRT-profile with Single Sign On implementation",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "sporza.be",
-          "description": "Sporza is the brand name for all VRT sports broadcasts on radio, television, internet and multimedia.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/interactie/121-chat/",
-          "description": "VRT's future messaging platform. It allows users to send chat messages and images with radio-station hosts. In the future, new features will be added like video upload, polls, group chat, ...\n\nTo be able to use the messaging platform, you have to register for a VRT profile.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/vrtmax",
-          "description": "VRT's online video platform. It allows its users to (re-)watch television programs of its brands één, Canvas and Ketnet on the internet. \n\nTo be able to fully use VRT MAX, you have to register for a VRT profile. Using all of VRT MAX's content is only possible for users with a Belgian residential address. Without the login, you can still watch the live channels.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "vrt.be/vrtnws",
-          "description": "VRT NWS is the news brand of VRT. Informing the Flemish citizen is an essential part of it's job.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Brand Sites",
-          "description": "All brand sites owned by VRT.\n\nThe main site www.vrt.be and www.vrt.be/* is also \"No bounty\" (except paths in the \"in scope\" section)",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "cds.vrt.radio",
-          "description": "The cds domain for VRT radio sites.",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "innovatie.vrt.be",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "shop.*.be",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
