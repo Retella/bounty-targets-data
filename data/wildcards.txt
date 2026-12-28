@@ -1251,7 +1251,6 @@ info*semtech.com
 *.zurichkotak.com
 *.zurichna.com
 *.zurichseguros.com.ec
-*.krisp.ai
 *.whatnot.com
 *.apislatam.com
 *.aplicacioneslatam.com.ar
@@ -2028,7 +2027,6 @@ www.paypal-*.com
 *.skypoker.com
 *.skyvegas.com
 *.sportinglife.com
-*.bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -2173,7 +2171,6 @@ www.paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -2363,10 +2360,22 @@ www.paypal-*.com
 *.digimobil.es
 *.rcs-rds.ro
 *.digi.ro
+*.dpgmedia.be
+*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
 *.driessen.software
+*.docsend.com
+*.dropbox.com
+*.dropboxer.net
+*.dropboxforum.com
+*.dropboxpartners.com
+*.hellofax.com
+*.hellosign.com
+*.helloworks.com
+*.reclaim.ai
+*.dash.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -2454,7 +2463,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.libelle.nl
 *.liferay.com
 *.marionnaud.fr
 *.marionnaud.es
@@ -2476,8 +2484,6 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
 *.nestle.com
 *.inboundrelease.com
 *.certifiedpickup.com
@@ -2773,6 +2779,10 @@ aqora.naiad.*
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
