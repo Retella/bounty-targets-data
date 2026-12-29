@@ -2360,8 +2360,6 @@ www.paypal-*.com
 *.digimobil.es
 *.rcs-rds.ro
 *.digi.ro
-*.dpgmedia.be
-*.dpgmedia.nl
 *.dashlane.com
 *.demorgen.be
 *.volkskrant.nl
@@ -2424,14 +2422,6 @@ sks-*.exo.io
 *.myonplanu.com
 *.flywire.tech
 *.flywire.com
-*.data.api.platform.here.com
-*.metrics.platform.here.com
-*.platform.here.com
-*.router.hereapi.com
-*.subp-router.hereapi.com
-*.hereapi.com
-*.scbe.api.here.com
-*.here.com
 *.parool.nl
 *.houseofhr.com
 *.humo.be
@@ -2792,8 +2782,6 @@ aqora.naiad.*
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.vtm.be
-*.vtmgo.be
 *.vlerick.com
 *.deliciousbrains.com
 *.studiopress.com
