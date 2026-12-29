@@ -158,67 +158,6 @@
     }
   },
   {
-    "id": "30f445f7-ca4c-4130-9434-49add5c6ac74",
-    "name": "Algemeen Dagblad",
-    "company_handle": "dpgm",
-    "handle": "algemeendagblad",
-    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "myaccount.ad.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl",
-          "description": "excluding\n* ad.nl/service\n* ad.nl/inloggen\n* ad.nl/login\n* ad.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl/abonnementen",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ad.nl",
-          "description": "excluding abonnement.ad.nl",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.ad.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "611efbaa-333e-4b7c-a3c0-89665abd3fe3",
     "name": "Altera",
     "company_handle": "altera",
@@ -3607,265 +3546,6 @@
     }
   },
   {
-    "id": "e540980d-b56e-4956-afff-f914653a4f6e",
-    "name": "Dropbox Bug Bounty",
-    "company_handle": "dropbox",
-    "handle": "dropbox",
-    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 10000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "api.dropbox.com",
-          "description": "Dropbox Public API",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "Dropbox.com",
-          "description": "Dropbox Core Web Application",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "HelloSign.com",
-          "description": "HelloSign (now Dropbox Sign)",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "sign.dropbox.com",
-          "description": "Sign by Dropbox (formerly HelloSign)",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "ios",
-          "endpoint": "1080074001",
-          "description": "Dropbox EMM iOS Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "327630330",
-          "description": "Dropbox iOS Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "app.Reclaim.ai",
-          "description": "Reclaim.ai Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.android",
-          "description": "Dropbox Android Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "docsend.com",
-          "description": "Docsend Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Desktop Application",
-          "description": "Dropbox for MacOS and PC",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "dropbox.com/paper",
-          "description": "Paper by Dropbox Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "HelloFax.com",
-          "description": "HelloFax Web Application",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.docsend.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropbox.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxer.net",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxforum.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dropboxpartners.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hellofax.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.hellosign.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.helloworks.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.reclaim.ai",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.dash.ai",
-          "description": null,
-          "impact": "No Bounty"
-        },
-        {
-          "type": "ios",
-          "endpoint": "6450553960",
-          "description": "Dash by Dropbox iOS Application",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.dash",
-          "description": "Dash by Dropbox Android Application",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "url",
-          "endpoint": "dash.ai",
-          "description": "Web Browser Extension",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": "dash.dropbox.com",
-          "description": "Dash by Dropbox MacOS and PC",
-          "impact": "No Bounty"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.tigrisdata.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.tigrisdata.io",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "ios",
-          "endpoint": "1126623662",
-          "description": "Paper by Dropbox iOS Application",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Boxcryptor",
-          "description": "Including: \n\n*.boxcryptor.com",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.dropbox.paper",
-          "description": "Paper by Dropbox Android Application",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community-dev.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community-stage.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "community.dropbox.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Capture macOS Desktop App",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Capture Windows Desktop App",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Dropbox Passwords",
-          "description": "Including:\n\niOS and Android Applications",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Formswift",
-          "description": "Including:\n\n*.formswift.com",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "replay.dropbox.com",
-          "description": "Dropbox Replay is undergoing a planned deprecation and replacement. The current Replay application and its associated APIs are out of scope until the new version is released.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "b31aef04-c63f-429f-b965-f92c94e5eec3",
     "name": "Dropbox Vulnerability Disclosure Program ",
     "company_handle": "dropbox",
@@ -4713,6 +4393,54 @@
           "impact": "Out of scope"
         }
       ]
+    }
+  },
+  {
+    "id": "0bcc2455-bd63-490b-b725-890a93a1c678",
+    "name": "Fing Bug Bounty Program",
+    "company_handle": "lansweeper",
+    "handle": "fing",
+    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 3500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "service.fing.com",
+          "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.fing.com",
+          "description": "The Fing web application that gives you an overview of all monitored networks",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "Fing desktop",
+          "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "www.fing.com*",
+          "description": "Always use \"intigriti.me\" address for any web form",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": []
     }
   },
   {
@@ -6734,6 +6462,133 @@
     }
   },
   {
+    "id": "06ea3a06-58d5-4173-af0e-c2f1f98714c6",
+    "name": "Lansweeper Bug Bounty Program",
+    "company_handle": "lansweeper",
+    "handle": "lansweeper1",
+    "url": "https://www.intigriti.com/programs/lansweeper/lansweeper1/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "app.lansweeper.com",
+          "description": "The cloud Platform, this also includes lecstaticcontent.lansweeper.com\n\nYou can request your trial on our website: https://www.lansweeper.com/download/ but always use \"intigriti.me\" address for any user account\n\nWith this trial you get access to our cloud platform (app.lansweeper.com) and Lansweeper Discovery.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "fb.lansweeper.com",
+          "description": "More information: https://www.lansweeper.com/product/features/integrate/flow-builder/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "edge.lansweeper.com",
+          "description": "Domain used during the two-way sync process between the local web console (on-premises software) and the cloud platform. \n\nYou can request your trial on our website: https://www.lansweeper.com/download/ but always use \"intigriti.me\" address for any user account. You have to install the on-premises software (try on-premises software) and link this to a cloud version. With this set-up you get access to our cloud platform (app.lansweeper.com), our on-premises scanner and the sync process (edge.lansweeper.com) between these two.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.lansweeper.com",
+          "description": "Data API used for integrations with our cloud platform (app.lansweeper.com). \nMore information about our Data API: https://developer.lansweeper.com/docs/data-api/get-started/welcome",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "backoffice.lansweeper.com",
+          "description": "Internal backoffice portal for cloud platform\nNo authorisation will be given",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.lansweeper.com/trial",
+          "description": "Demo site with demo data to test the cloud platform\n\nAlways use \"intigriti.me\" address for any web form",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "autoupdateapi.lansweeper.com",
+          "description": "API for updating on-premise software",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "docs.lansweeper.com",
+          "description": "Lansweeper's technical documentation",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "login.lansweeper.com",
+          "description": "Auth0 identitiy provider for cloud platform.\nAlways use \"intigriti.me\" address for any user account",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.lansweeper.com",
+          "description": "Always use \"intigriti.me\" address for any web form\n\n**Out of scope for this domain:**\nStore.lansweeper.com\nwww.lansweeper.com/forum\nThird-party plug-ins (e.g. Pardot - CleverBridge - Botpress)",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.lansweeper.com",
+          "description": "Any other public-facing Lansweeper related URL",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "other",
+          "endpoint": "Lansweeper Classic",
+          "description": "Our on-premises IT asset discovery and inventory platform. Installed and run entirely within the customer's own environment.\n\nDownload and installation info: https://docs.lansweeper.com/classic/docs/install-lansweeper-on-prem\nSystem requirements: https://docs.lansweeper.com/classic/docs/lansweeper-installation-requirements",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "Lansweeper Discovery",
+          "description": "Our new Lansweeper Discovery to discover IT and OT devices. This is the default software you will get when you start a trial.\n\n* Scanner can be downloaded from the cloud platform, more info here: https://community.lansweeper.com/t5/sites/install-network-discovery/ta-p/72388\n* Info on Lansweeper Discovery: https://community.lansweeper.com/t5/sites/lansweeper-discovery/ta-p/75199#feedbackquestions\n* OT specific: https://community.lansweeper.com/t5/lansweeper-ot/how-to-scan-your-ot/ta-p/64599",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://lsagentrelay.lansweeper.com/",
+          "description": "Our cloud relay server connection using LsAgent. If the computers you're scanning do not have a direct connection to your Lansweeper installation, scanned LsAgent data can be sent to our relay server in the cloud. This is only used in our old Lansweeper Classic software, so if you start the trial you should select our on-premises software (Lansweeper Classic).\n\nOur LsAgent is a cross-platform scanning agent that can scan computers both inside and outside of your network. It automatically collects an inventory from the computer it's installed on and sends the data back to the Lansweeper Classic installation, this can be done through our relay server in the cloud.\n\nFor this, you must enable relay access in your Lansweeper Classic installation. \nScanned LsAgent data is sent securely over HTTPS (TLS 1.2) to the relay server in Microsoft Azure, where it is encrypted as well. Your Lansweeper scanning server can retrieve the scanned data from the relay server, after which it is deleted from the relay. In order to use the relay server, make sure outbound traffic is allowed on your Lansweeper scanning server. Specifically, the scanning server must be able to make an outbound connection to port 443 of lsagentrelay.lansweeper.com, the cloud relay server. \n\nMore information about LsAgent can be found on our website: https://community.lansweeper.com/t5/scanning-your-network/introduction-to-lsagent-for-windows-linux-and-mac/ta-p/64473\n\nThe use of the relay server must explicitly be enabled in the Lansweeper web console. It is not enabled by default!",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "other",
+          "endpoint": " lsrunase2.0 and lsencrypt2.0 ",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "careers.lansweeper.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.lansweeper.com/forum",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "9889b03a-9d1e-44fd-b635-af6e8bd72950",
     "name": "Liferay VDP",
     "company_handle": "liferay",
@@ -8182,102 +8037,6 @@
     }
   },
   {
-    "id": "13e4f5c9-5d05-4b55-b957-b036854c6ec6",
-    "name": "NVIDIA Public Bug Bounty",
-    "company_handle": "nvidia",
-    "handle": "nvidiapublicbugbounty",
-    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 150,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 15000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "other",
-          "endpoint": "Host GPU visibility or state from containers granted GPU access",
-          "description": null,
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": " new CDI-based architecture",
-          "description": "Refer to github documentation: https://github.com/cncf-tags/container-device-interface",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "other",
-          "endpoint": "All Other NVIDIA Container Toolkit Assets",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "libNVVM API",
-          "description": "**libNVVM API** provides an interface for generating PTX code from both binary and text NVVM IR inputs. Compatible input can be generated by tools and libraries that produce LLVM 7.0 IR and bitcode.\n\nMore information: https://docs.nvidia.com/cuda/libnvvm-api/index.html",
-          "impact": "Tier 1"
-        },
-        {
-          "type": "other",
-          "endpoint": "Nsight Systems",
-          "description": "**NSIGHT Systems CLI** provides a simple interface to collect on a target without using the GUI. The collected data can then be copied to any system and analyzed later.\n\nThe CLI is distributed in the Target directory of the standard Nsight Systems download package.\n\nIf you wish to run the CLI without root (recommended mode), you will want to install in a directory where you have full access.\n\nMore information: https://docs.nvidia.com/nsight-systems/UserGuide/index.html\n\n**In Scope:**\n* Security testing for Nsight Systems should be limited to the CUDA Toolkit on x86 desktop platforms.\n\n* Ensure that many Nsight Systems commands, which require super-user privileges, cannot be overridden through privilege escalation during security testing.",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": "NVIDIA Nsight Developer Tools",
-          "description": "**NVIDIA Nsight Developer Tools** are a powerful set of libraries, SDKs, and developer tools spanning across desktop and mobile targets that enable developers to build, debug, profile, and develop software that utilizes the latest accelerated computing hardware.\n\nMore information about all dev tools: https://developer.nvidia.com/tools-overview\n\n---\n\n**Scoping focus:**\n\n*Debugger Security:*\nLook for Hardware Misconfiguration:\nEnsure debuggers do not allow hardware to be put in a bad state.\nThis is critical in cloud environments to prevent one container from affecting other users or the entire machine.\n\n*Virtualization Security:*\nInvestigate any actions that could lead to escaping virtualization.\nEscaping virtualization can compromise the security of the entire system.\n\n*User Permissions:*\nCheck that only super users have the rights to control or affect processes belonging to other users.\nRelated article, see overview point 2: https://developer.nvidia.com/nvidia-development-tools-solutions-err_nvgpuctrperm-permission-issue-performance-counters\n\n*Context Isolation:*\nFocus on ensuring that profilers maintain strict context isolation.\nVerify that profilers do not interfere with or access other applications during context switches.\n\nTest for vulnerabilities that could allow a profiler to escape its designated context and affect other processes.\n\nBy concentrating on these areas, security researchers can help identify and mitigate potential security risks associated with profilers.\n\n**Further resources about specific dev tools**\n\n**CUDA-GDB** is the NVIDIA tool for debugging CUDA applications on Linux and QNX systems.: https://docs.nvidia.com/cuda/cuda-gdb/index.html\n\n**Nsight Compute** is an interactive kernel profiler for CUDA applications. It provides detailed performance metrics and API debugging via a user interface and command line tool.: https://docs.nvidia.com/nsight-compute/index.html\n\n**Nsight Eclipse Plugins** offers full-featured IDE that provides an all-in-one integrated environment to edit, build, debug and profile CUDA-C applications.: https://docs.nvidia.com/cuda/nsightee-plugins-install-guide/index.html\n\n**NVIDIA® Nsight™ Eclipse Edition** is a unified CPU plus GPU integrated development environment (IDE) for developing CUDA® applications on Linux and Mac OS X for the x86, and ARM platforms. It is designed to help developers on all stages of the software development process.: https://docs.nvidia.com/cuda/nsight-eclipse-plugins-guide/index.html\n\n**Compute Sanitizer** is a functional correctness checking suite included in the CUDA toolkit: https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html\n\n**The Nsight Systems CLI** provides a simple interface to collect on a target without using the GUI. The collected data can then be copied to any system and analyzed later.: https://docs.nvidia.com/nsight-systems/UserGuide/index.html",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": "NVRTC library",
-          "description": "**NVRTC** is a runtime compilation library for CUDA C++. It accepts CUDA C++ source code in character string form and creates handles that can be used to obtain the PTX. The PTX string generated by NVRTC can be loaded by cuModuleLoadData and cuModuleLoadDataEx, and linked with other modules by using the nvJitLink library or using cuLinkAddData of the CUDA Driver API. This facility can often provide optimizations and performance not possible in a purely offline static compilation.\n\nMore information: https://docs.nvidia.com/cuda/nvrtc/",
-          "impact": "No Bounty"
-        },
-        {
-          "type": "other",
-          "endpoint": "CUDA Libraries",
-          "description": "**Scoping guidance:**\n* Only test most CUDA toolkit major/minor release, example: version 13.1. Download link: https://developer.nvidia.com/cuda-downloads\n* Test nvJPEG most recent version included in CUDA toolkit\n* Test nvCOMP most recent version, download link: https://developer.nvidia.com/nvcomp-downloads\n\n**Out of scope:**\nAll libraries and versions not explicitly mentioned above\n\nDeprecated platforms: maxwell, pascal and volta",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "NVCC",
-          "description": "**NVCC is the CUDA Compiler Driver**\n\nMore information: https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "other",
-          "endpoint": "nvJitLink APIs",
-          "description": "**nvJitLink** The JIT Link APIs are a set of APIs which can be used at runtime to link together GPU devide code.\n\nMore information:  https://docs.nvidia.com/cuda/nvjitlink/index.html",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "CUDA Runtime APIs",
-          "description": "Documentation: https://docs.nvidia.com/cuda/cuda-driver-api/index.html",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "other",
-          "endpoint": "CUDA Driver APIs",
-          "description": "Documentation: https://docs.nvidia.com/cuda/cuda-runtime-api/index.html",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "c45fe6df-1e31-4701-8e75-e9f01919ea20",
     "name": "NVIDIA Vulnerability Disclosure Program",
     "company_handle": "nvidia",
@@ -8923,6 +8682,157 @@
         {
           "type": "wildcard",
           "endpoint": "*.vectus.in",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "694f3e58-f408-4a3f-8e2a-1b562650399a",
+    "name": "Personio",
+    "company_handle": "personio",
+    "handle": "personio",
+    "url": "https://www.intigriti.com/programs/personio/personio/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 5000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.app.personio-dev.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.app.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.personio-internal.de",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.personio.tools",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.personio-dev.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.personio.de",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.personiowhistleblowing.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://hug.personio.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://sec-test-<intigriti handle>-<nn>.personio.de",
+          "description": "Please see FAQ for creation instructions",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.personio.com/free-trial/",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.personio.de/kostenlos-testen/",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://community.personio.com",
+          "description": "This is a feature outsourced to [Gainsight](https://www.gainsight.com/).\nPlease use [their Vulnerability Disclosure Program](https://www.gainsight.com/security/vulnerability-disclosure-program/) for any findings, but feel free to drop a submission here if its a `Critical` finding that direcly entails a High impact to Personio.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "Other assets owned by Personio",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.circula.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": " www.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "personio.slack.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "statuspage.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "support.personio.de",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.personio.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.personio.es",
           "description": null,
           "impact": "Out of scope"
         }
@@ -12931,162 +12841,6 @@
     }
   },
   {
-    "id": "2e52d6d3-da18-467f-836e-7a22b82bef5f",
-    "name": "Tomorrowland",
-    "company_handle": "tomorrowland",
-    "handle": "tomorrowland",
-    "url": "https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 0,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "cas.tomorrowland.com",
-          "description": "Bounty Boosts: This application is temporarily treated as a Tier 2 app for the duration of the spotlight period.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.weareone.world",
-          "description": "Currently as T2, will be evaluated on individual basis.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "belgium.tomorrowland.com",
-          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "brasil.tomorrowland.com",
-          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "android",
-          "endpoint": "com.tomorrowland.oneworldradio",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "globaljourney.tomorrowland.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "my.tomorrowland.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "ios",
-          "endpoint": "one-world-radio-tomorrowland/id1485778856",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "tlbe.prod.tomorrowland.com",
-          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "tlbr.prod.tomorrowland.com",
-          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "tlfr.prod.tomorrowland.com",
-          "description": "Vulnerabilities found on either TLFR/TLBR/TLBE.prod.tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "winter.tomorrowland.com",
-          "description": "Vulnerabilities found on either winter/brasil/belgium .tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "winterpackages.tomorrowland.com",
-          "description": "Out of Scope: bypassing payment process",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.tomorrowland.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "store.tomorrowland.com",
-          "description": "Vulnerabilities found on either brasil-store/store .tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "brasil-store.tomorrowland.com",
-          "description": "Vulnerabilities found on either brasil-store/store .tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.stag.tomorrowland.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.stag.weareone.world",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.tomorrowland.com",
-          "description": null,
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "components.stag.tomorrowland.com",
-          "description": "Vulnerabilities found on either components.stag.tomorrowland.com or components.tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 3"
-        },
-        {
-          "type": "url",
-          "endpoint": "components.tomorrowland.com",
-          "description": "Vulnerabilities found on either components.stag.tomorrowland.com or components.tomorrowland.com will be considered duplicate.",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "0d0034de-b53e-47b8-9a9d-41c302c49b5a",
     "name": "Torfs",
     "company_handle": "torfs",
@@ -13808,6 +13562,223 @@
           "type": "url",
           "endpoint": "https://wpengine.com/contact/",
           "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7999e698-363d-49e2-bd34-4ce47556d03c",
+    "name": "Water-Link",
+    "company_handle": "waterlink",
+    "handle": "water-link",
+    "url": "https://www.intigriti.com/programs/waterlink/water-link/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 25,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 5000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "desktop.water-link.be",
+          "description": "Our Citrix environment for remote access",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "pit.water-link.be",
+          "description": "Our intranet portal",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.aww.be",
+          "description": "The previously used primary domain",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.water-link.be",
+          "description": "Our main website for customer facing content",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "indussiibis.water-link.be",
+          "description": "Website for demonstration of a particular Water-Link site",
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "water-link-jaarverslag.be",
+          "description": "Domain with the annual figures of our organisation.",
+          "impact": null
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.mijnwater-link.be",
+          "description": "Our customer facing portal for managing customer information and payments",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "aquawardsspatial.water-link.be",
+          "description": "Part of the GIS system allowing citizens and companies to consult relevant infrastructure data",
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "aquawardsoperate.water-link.be",
+          "description": "Part of the GIS system allowing citizens and companies to consult relevant infrastructure data",
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "waterkracht-levering.be",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "induss.eu",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "rio-link.be",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "water-kracht-levering.eu",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "adelta.be",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "waterkracht-levering.eu",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "aww.eu",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "waterlink.be",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "water-kracht-levering.be",
+          "description": null,
+          "impact": null
+        },
+        {
+          "type": "url",
+          "endpoint": "waterstoringen.be",
+          "description": null,
+          "impact": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "waterwise.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "peppol-a.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "aquawise.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "oxum.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "peppol-t.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "storingvideo-t.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "wl_dev.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "wl_acc.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "aquawardsoperateacc.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "gisacc(*).water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "secrets.water-link.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "feedback.water-link.be",
+          "description": "SAAS application managed by an external partner",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "jobs.water-link.be",
+          "description": "SAP application managed by an external partner",
           "impact": "Out of scope"
         }
       ]

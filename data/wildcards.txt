@@ -427,6 +427,7 @@ static*.twilio.com
 *.temperkote.com
 *.teroson-bautechnik.com
 *.teroson.*
+*.the-academyofhair.com
 *.tobcrm-hcb.cn
 *.toneskincare.com
 *.tryloctite.cn
@@ -2237,7 +2238,6 @@ www.paypal-*.com
 *.coinbase.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
-*.ad.nl
 *.reserveamerica.com
 *.aspirafocus.com
 *.attentia.be
@@ -2364,16 +2364,6 @@ www.paypal-*.com
 *.demorgen.be
 *.volkskrant.nl
 *.driessen.software
-*.docsend.com
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
-*.reclaim.ai
-*.dash.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -2390,6 +2380,7 @@ www.paypal-*.com
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
+www.fing.com*
 *.wpm-payment.co.uk
 *.wpm-payment.com
 *.wpm-pay.co.uk
@@ -2453,6 +2444,7 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
+*.lansweeper.com
 *.liferay.com
 *.marionnaud.fr
 *.marionnaud.es
@@ -2503,6 +2495,12 @@ sks-*.exo.io
 *.wavin.io
 *.zephex.com
 aqora.naiad.*
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.mybring.com
@@ -2769,10 +2767,6 @@ aqora.naiad.*
 *.rallyforrestaurant.com
 *.ibizdna.com
 *.rallyforestaurants.com
-*.weareone.world
-*.stag.tomorrowland.com
-*.stag.weareone.world
-*.tomorrowland.com
 *.trouw.nl
 *.truelayer.com
 *.zimpler.net
@@ -2787,8 +2781,9 @@ aqora.naiad.*
 *.studiopress.com
 *.wpengine.io
 *.wpesvc.net
-*.water-link.be
 *.aww.be
+*.water-link.be
+*.mijnwater-link.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
