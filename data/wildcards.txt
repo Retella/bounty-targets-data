@@ -2164,6 +2164,8 @@ www.paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
+*.algolia.net
+*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -2418,7 +2420,6 @@ sks-*.exo.io
 *.hln.be
 *.parool.nl
 *.houseofhr.com
-*.humo.be
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.iciparisxl.be
