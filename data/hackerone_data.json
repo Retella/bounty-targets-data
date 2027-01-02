@@ -519,6 +519,28 @@
     "targets": {
       "in_scope": [
         {
+          "asset_identifier": "codes.common.dyou.prod",
+          "asset_type": "APPLE_STORE_APP_ID",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "codes.common.dyou.prod",
+          "asset_type": "GOOGLE_PLAY_APP_ID",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "d-you Wallet Android Test",
           "asset_type": "GOOGLE_PLAY_APP_ID",
           "availability_requirement": null,
@@ -641,6 +663,61 @@
         },
         {
           "asset_identifier": "https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/wpb",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://wallet-backend.apps.eudiw.gov.de/v1/mdvm",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://wallet-backend.apps.eudiw.gov.de/v1/pns",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "high"
+        },
+        {
+          "asset_identifier": "https://wallet-backend.apps.eudiw.gov.de/v1/rwsca",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://wallet-backend.apps.eudiw.gov.de/v1/status-lists",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://wallet-backend.apps.eudiw.gov.de/v1/wpb",
           "asset_type": "API",
           "availability_requirement": null,
           "confidentiality_requirement": null,
@@ -160104,7 +160181,7 @@
     "name": "Payoneer",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 79,
+    "response_efficiency_percentage": 81,
     "submission_state": "open",
     "url": "https://hackerone.com/payoneer",
     "website": "http://payoneer.com",
@@ -162266,7 +162343,7 @@
     "name": "Razorpay",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 55,
+    "response_efficiency_percentage": 57,
     "submission_state": "open",
     "url": "https://hackerone.com/razorpay",
     "website": "https://razorpay.com",
@@ -465238,7 +465315,7 @@
     "name": "Xiaomi",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 73,
+    "response_efficiency_percentage": 74,
     "submission_state": "open",
     "url": "https://hackerone.com/xiaomi",
     "website": "http://www.mi.com",
