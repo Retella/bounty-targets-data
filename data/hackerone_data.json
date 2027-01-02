@@ -77237,7 +77237,7 @@
     "name": "REI BBP",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 81,
+    "response_efficiency_percentage": 82,
     "submission_state": "open",
     "url": "https://hackerone.com/rei_bbp",
     "website": "http://rei.com",
@@ -442501,6 +442501,17 @@
           "max_severity": "none"
         },
         {
+          "asset_identifier": "admin2.8x8.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "NextGen preview: 8x8 Admin Console",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        },
+        {
           "asset_identifier": "com.atlassian.JitsiMeet.ios",
           "asset_type": "APPLE_STORE_APP_ID",
           "availability_requirement": "medium",
@@ -464639,7 +464650,7 @@
     "name": "Lark Technologies",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 72,
+    "response_efficiency_percentage": 73,
     "submission_state": "open",
     "url": "https://hackerone.com/lark_technologies",
     "website": "https://www.larksuite.com",
